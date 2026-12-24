@@ -4,70 +4,33 @@
 [![codecov](https://codecov.io/gh/paulchiu/lean-coffee-timer/graph/badge.svg?token=FWQEFXSRBB)](https://codecov.io/gh/paulchiu/lean-coffee-timer)
 [![License](https://img.shields.io/github/license/paulchiu/lean-coffee-timer)](https://github.com/paulchiu/lean-coffee-timer/blob/main/LICENSE)
 
-A simple timer for tracking Lean Coffee meetings.
-
-## Features
-
-- ⏱️ Customizable topic time settings.
-- ⏳ Extendable time for when discussions run long.
-- 🔔 Audio notifications when time is running low.
-- 🌓 Dark/light theme toggle.
-- 📱 Mobile friendly.
+A timer for [Lean Coffee](https://www.leancoffee.org) meetings, where the group picks topics and timeboxes each discussion.
 
 ## Usage
 
-1. Set your desired topic time (default: 5 minutes).
-2. Set your extension time (default: 2 minutes).
-3. Click "Start Discussion" to begin the timer.
-4. When time is running low, you'll hear beep notifications.
-5. When time expires, you'll hear an alarm.
-6. Click "Extend" if the group wants to continue the discussion.
-7. Click "Reset" to start over with a new topic.
+1. Set the time per topic (5 minutes by default) and the extension time (2 minutes by default).
+2. Click "Start Discussion" to start the timer.
+3. A beep sounds when time is running low, and an alarm sounds when it runs out.
+4. Click "Extend" to add the extension time if the group wants to keep talking.
+5. Click "Reset" to start again with the next topic.
+
+There is a dark/light theme toggle, and the layout works on mobile.
 
 ## Development
 
-### Prerequisites
-
-- Node.js (v24+) with NPM
-
-### Installation
+Needs Node.js 24 or later.
 
 ```bash
-# Clone the repository
 git clone https://github.com/paulchiu/lean-coffee-timer.git
 cd lean-coffee-timer
-
-# Install dependencies
 npm install
-```
-
-### Running locally
-
-```bash
 npm run dev
 ```
 
-The application will be available at http://localhost:5173
+The dev server runs at http://localhost:5173. `npm run build` builds for production.
 
-### Building for production
-
-```bash
-npm run build
-```
-
-## Built with
-
-- [Howler](https://howlerjs.com/)
-- [Lucide Icons](https://lucide.dev/)
-- [React](https://react.dev/)
-- [Shadcn](https://ui.shadcn.com/)
-- [TypeScript](https://www.typescriptlang.org/)
-- [Vite](https://vitejs.dev/)
+Built with [React](https://react.dev/), [TypeScript](https://www.typescriptlang.org/), [Vite](https://vitejs.dev/), [Shadcn](https://ui.shadcn.com/), [Howler](https://howlerjs.com/) and [Lucide Icons](https://lucide.dev/).
 
 ## License
 
 MIT
-
-## Learn More
-
-For more information about Lean Coffee, visit [leancoffee.org](https://www.leancoffee.org)
